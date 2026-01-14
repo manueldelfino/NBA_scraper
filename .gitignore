@@ -1,0 +1,8 @@
+# Ignora tutti i file di dati
+*.csv
+*.json
+*.xlsx
+
+# Ignora le cartelle spazzatura di Python
+__pycache__/
+*.pyc
